@@ -20,7 +20,7 @@ format:
 
 . . .
 
-![Git Branching. Source: docs.wavemaker.com](https://docs.wavemaker.com/learn/assets/images/branching-model-121bd320dd2f5972a5f6ce2fb19a3f4e.png){width=400px fig-align="center" style="font-size: 30px;"}
+![Git Branches. Source: book.the-turing-way.org](https://book.the-turing-way.org/build/sub-branch-60a0ca37368e57502e0b811a39076cb6.png){width=700px fig-align="center" style="font-size: 30px;"}
 
 ## Ok, now what is GitHub? {style="font-size: 0.9em;"}
 
@@ -47,7 +47,7 @@ format:
 ::: {.column width="60%" style="border-left: 1px solid #ddd; padding-left: 20px;"}
 
 ::: {.fragment fragment-index=1}
-### ![](https://github.githubassets.com/assets/GitHub-Logo-ee398b662d42.png){height="50px"}
+### ![](https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png){height="50px"} ![](https://github.githubassets.com/assets/GitHub-Logo-ee398b662d42.png){height="50px"}
 **The Platform**
 :::
 
@@ -66,22 +66,22 @@ format:
 :::
 
 
-## A usual workflow in Open Source {style="font-size: 0.9em;"}
+## A usual workflow in Open Source {style="font-size: 0.6em;"}
 
 :::: {.columns}
 
 ::: {.column width="33%"}
-#### The Upstream repo
-The original project on GitHub.
+#### Upstream ![](https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png){height="50px"}
+The original project on GitHub 
 :::
 
 ::: {.column width="33%"}
-#### Your fork
-Your personal copy on GitHub.
+#### Your fork ![](https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png){height="50px"}
+Your personal copy on GitHub. 
 :::
 
 ::: {.column width="33%"}
-#### Your local repo
+#### Your local repo ![](https://cdn-icons-png.flaticon.com/512/59/59505.png){height="50px"}
 The files on your computer.
 :::
 
@@ -93,8 +93,9 @@ The files on your computer.
 %%| fig-align: center
 sequenceDiagram
   participant Upstream
-  Upstream->>Fork: Fork repo (once)
   participant Fork
+  participant Local
+  Upstream->>Fork: Fork repo (once)
   Fork->>Local: Clone repo (once)
   Note right of Local: New branch<br/>Make changes to project<br/>Add (Stage) & Commit changes
   Local->>Fork: Push
